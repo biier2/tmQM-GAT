@@ -14,11 +14,11 @@ code in this repository.
 | `data_indices/excluded_ids.csv` | 18,164 excluded records with reason: `no_TM` (425), `unparseable_SMILES` (7,383), `isomorphism_failed` (10,356). |
 | `data_indices/atom_maps.npz` | Per-complex SMILES→XYZ atom map for all 90,377 records: `csv_idx`, `csd_codes`, `match_src` (matching stage), `n_atoms`, `sm2xyz` (90,377 × 101, padded with −1). |
 | `data_indices/baseline_splits.npz` | SchNet/DimeNet++ split and the three-fold cross-validation used for the baselines: `te_idx` (13,557), `cv_idx` (76,820), `fold_{0,1,2}_{train,val}`. |
-| `data_indices/xai_indices.npy` | 2,000 domain indices used for the perturbation-attribution analysis (`RandomState(123).choice(90377, 2000, replace=False)`). |
+| `data_indices/xai_indices.npy` | 2,000 domain indices used for the perturbation-attribution analysis: the fixed 13,556-complex test set sampled with `RandomState(20261114).choice(len(te_idx), 2000, replace=False)` (SI Section S5.2). |
 | `data_indices/ablation_diffs.csv` | 24 seed-by-property R² differences for the corrected metal-weighting ablation. |
 | `data_indices/metal_weight_table.csv`, `metal_weight_summary.csv` | Metal-specific sample counts and weights for the main cohort (29 metals) and the summary of both cohorts. `analysis/verify_metal_weight.py` re-derives the table and recounts the metals from the public SMILES. |
 | `data_indices/tmqmg_pairs.csv` | Mapping of the 73,438 tmQMg evaluation rows to `pred_row`, `csv_row`, CSD code and SMILES. |
-| `data_indices/catalysts_18_etkdg.sdf`, `catalysts_18_etkdg.json` | ETKDG conformers of the 18 case-study catalysts and their metadata (embedding and MMFF return codes, RDKit version). |
+| `data_indices/catalysts_18_etkdg.sdf`, `catalysts_18_etkdg.json` | **Historical export** of ETKDG conformers for 18 catalysts, including Fe-cat2, which was removed from the final case study. The final 17-catalyst inputs and reference values are in SI Table S29 and `repro/fig7_r26_20261115/data/case_study_corrected_20261115.json`; metadata (embedding and MMFF return codes, RDKit version) are retained for the archive. |
 | `data_indices/index_reconciliation.json`, `tmqmg_reconciliation.json`, `metal_weight_reconciliation.json`, `xai_ablation_reconciliation.json`, `catalysts_etkdg_verification.json` | Filter counts, cross-checks against the source CSV columns, and regeneration tolerances. |
 | `preds/test_preds_*.npz` | Member and ensemble predictions, `y_true` and `te_idx` for the eight GAT variants, SchNet and DimeNet++ on the held-out test set. |
 | `preds/crossfunct_A_preds.npz` | Predictions of the SMILES-only ensemble on the 73,438-complex tmQMg transfer set. |

@@ -21,7 +21,7 @@ Evidence, all verifiable from the files in this folder and `preds/`:
    `current_manuscript_data/crossfunct_A_results.json` is 0.8768 / 0.9628 / 0.9654 /
    0.8698 / 0.9943 / 0.9839 / 0.9330, mean 0.9409, consistent with 0.941 / 0.933 /
    0.58 in the main text and with the panel annotations of the figure.
-3. The SI Table S3 caption reads "(SMILES GAT, tmQM TPSSh-D3BJ → tmQMg
+3. The SI Table S21 (originally S3) caption reads "(SMILES GAT, tmQM TPSSh-D3BJ → tmQMg
    PBE0-D3BJ/def2-TZVP, 73,438 complexes)".
 
 The title format used in the figure is `Cross-protocol transfer: SMILES GAT

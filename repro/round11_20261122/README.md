@@ -1,15 +1,15 @@
 # Round-11 revision material (2026-11-18 to 2026-11-22)
 
 Scripts and result files behind the analyses added in the last revision round:
-the total-charge control for DimeNet++ (SI Section S4.7 and Table S34), the
-GFN2-xTB timing quoted in SI Section S3.3 and Table S24, and the three supporting
-tables S31–S33.
+the total-charge control for DimeNet++ (SI Section S4.7 and Table S17, originally S34), the
+GFN2-xTB timing quoted in SI Section S3.3 and Table S10 (originally S24), and the three
+supporting tables S7, S23, and S8 (originally S31–S33).
 
 | Folder | Manuscript item | Contents |
 |---|---|---|
-| `charge_input/` | SI Section S4.7, Table S34; main-text Section 3.2, Abstract, Conclusions | `dimenetpp_q_train.py`, `build_charge_vector.py`, `merge_eval_q.py`, `fixed_q.npz`, `q_vs_base_results.json` |
-| `xtb_timing/` | SI Section S3.3, Table S24 | `bench_xtb.py`, `xtb_timing.json` |
-| `table_stats/` | SI Tables S31, S32, S33 | `compute_s31_s33.py`, `compute_s32.py` |
+| `charge_input/` | SI Section S4.7, Table S17 (originally S34); main-text Section 3.2, Abstract, Conclusions | `dimenetpp_q_train.py`, `build_charge_vector.py`, `merge_eval_q.py`, `fixed_q.npz`, `q_vs_base_results.json` |
+| `xtb_timing/` | SI Section S3.3, Table S10 (originally S24) | `bench_xtb.py`, `xtb_timing.json` |
+| `table_stats/` | SI Tables S7, S23, and S8 (originally S31, S32, S33) | `compute_s31_s33.py`, `compute_s32.py` |
 
 ## charge_input — DimeNet++ with the total molecular charge
 
@@ -108,10 +108,10 @@ python table_stats/compute_s31_s33.py --repo ../..
 python table_stats/compute_s32.py --repo ../.. --tmqm-csv /path/to/tmQM_y.csv
 ```
 
-- `compute_s31_s33.py` — Table S31 (per-property ensemble MAE of variants A–D,
-  from `preds/test_preds_*.npz`) and Table S33 (per-property paired differences
+- `compute_s31_s33.py` — Table S7, originally S31 (per-property ensemble MAE of variants A–D,
+  from `preds/test_preds_*.npz`) and Table S8, originally S33 (per-property paired differences
   for the five feature contrasts, member level, with the number of members whose
   difference has the sign of the mean).
-- `compute_s32.py` — Table S32 (per-property MAE and RMSE of the tmQMg transfer
-  predictions in the three CSD-code overlap groups of Table S25; reproduces the
+- `compute_s32.py` — Table S23, originally S32 (per-property MAE and RMSE of the tmQMg transfer
+  predictions in the three CSD-code overlap groups of Table S22, originally S25; reproduces the
   group sizes 54,661 / 9,706 / 9,071 and the mean R² values 0.6051 / 0.5771 / 0.4439).

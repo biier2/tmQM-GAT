@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """(Repository copy, 2026-11-25) Rerun the six 30k-subsample ablations (control + A-F, seeds 42/123/456) and
-persist the per-seed per-property test R2 needed for Table S27's intensive-5
+persist the per-seed per-property test R2 needed for Table S5's intensive-5
 same-sign statistics. Code below (data build, model, training loop) is the
 original ablation_full.ipynb code; only the paths and the runner are new.
 

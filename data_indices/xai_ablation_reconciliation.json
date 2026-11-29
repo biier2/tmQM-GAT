@@ -1,8 +1,9 @@
 {
   "xai": {
-    "generator": "np.random.RandomState(123).choice(90377, 2000, replace=False)",
+    "generator": "np.random.RandomState(20261114).choice(len(te_idx), 2000, replace=False); te_idx from data_indices/ensemble_split_new.npz (13,556-complex test set)",
     "n": 2000,
-    "domain_n": 90377
+    "test_n": 13556,
+    "source": "data_indices/ensemble_split_new.npz"
   },
   "ablation": {
     "source": "D:\\ml\\paper\\draft\\round7\\ablation_weight_recompute_r17q3.json",

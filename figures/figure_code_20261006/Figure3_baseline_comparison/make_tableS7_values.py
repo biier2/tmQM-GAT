@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""Recompute each cell of the new SI table Table S7 from baseline_results_new.json on the fly (for verification).
+"""Recompute each cell of the SI table now numbered S14 (originally S7) from baseline_results_new.json on the fly (for verification).
 
-   Table S7 = the per-property R² and MAE of the three models 2D GCN / GIN / 3D GCN on the same 13,556 test set.
+   The table (originally S7) gives the per-property R² and MAE of the three models 2D GCN / GIN / 3D GCN on the same 13,556 test set.
    Data source: output of server_package/server_baselines.py (new domain 90,377, single model seed 42).
 """
 import sys, os, json

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Recompute SI Table S31 (per-property ensemble MAE of variants A-D) and
-Table S33 (per-property paired differences for the five feature contrasts).
+"""Recompute SI Table S7, originally S31 (per-property ensemble MAE of variants A-D) and
+Table S8, originally S33 (per-property paired differences for the five feature contrasts).
 
 Inputs: preds/test_preds_{A,B,C,D}.npz of this repository (9 members, 13,556
 test complexes each).  Both tables are printed; nothing is written to disk.
@@ -37,14 +37,14 @@ def main():
         members[key] = z['preds'].astype(np.float64)
         y = z['y_true'].astype(np.float64)
 
-    print('=== Table S31: per-property ensemble MAE ===')
+    print('=== Table S7 (originally S31): per-property ensemble MAE ===')
     print('%-14s %5s %10s %10s %10s %10s' % ('Property', 'Unit', 'A', 'B', 'C', 'D'))
     for j, name in enumerate(NAMES):
         vals = [np.abs(ens[k][:, j] - y[:, j]).mean() for k in 'ABCD']
         print('%-14s %5s %10.4g %10.4g %10.4g %10.4g'
               % (name, UNITS[j], vals[0], vals[1], vals[2], vals[3]))
 
-    print('\n=== Table S33: per-property paired differences (member level) ===')
+    print('\n=== Table S8 (originally S33): per-property paired differences (member level) ===')
     r2 = {}
     for k in 'ABCD':
         r2[k] = np.array([[1 - ((members[k][i, :, j] - y[:, j]) ** 2).sum()

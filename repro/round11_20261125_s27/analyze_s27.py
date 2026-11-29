@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Recompute the Table 4 and Table S27 numbers from s27_rerun_results.json.
+"""Recompute the Table 4 and Table S5 (originally S27) numbers from s27_rerun_results.json.
 
 Prints, for the six comparisons (control = the ablation reference configuration,
 seeds 42/123/456):

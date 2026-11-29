@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Read-only: extract from the Gaussian logs in D:\\ml\\log the final SP job's
 Alpha/Beta HOMO-LUMO gap (eV), charge, multiplicity and route line.
-Output log_gaps.txt (for reconciling comment 43 / Table S16).
+Output log_gaps.txt (for reconciling comment 43 / Table S31, originally S16).
 
 Gaussian Pop=Full output layout (the prefix is repeated on every line and continuation line):
   Alpha occ. block (low energy→HOMO) → Alpha virt. block (LUMO→high energy)

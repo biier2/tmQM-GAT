@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Recompute SI Table S32: per-property MAE and RMSE of the tmQMg transfer
-predictions, split into the three CSD-code overlap groups of Table S25.
+"""Recompute SI Table S23, originally S32: per-property MAE and RMSE of the tmQMg transfer
+predictions, split into the three CSD-code overlap groups of Table S22 (originally S25).
 
 Inputs:
     preds/crossfunct_A_preds.npz            (9-member variant-A ensemble on the pairs)

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Figure 3(a) -- keeping only the 7 models of Table 3 (advisor comment of 2026-10-02:
    delete the three bars for 2D GCN, GIN, 3D GCN, so that Figure 3(a) corresponds exactly to Table 3;
-   the data of the three deleted models go instead into the new SI table Table S7, and this figure no longer needs their data files).
+   the data of the three deleted models go instead into the SI table now numbered S14 (originally S7), and this figure no longer needs their data files).
 
    The only difference from the previous version fig3a_intensive5.py: rows reduced from 10 to 7. Everything else is unchanged
    (canvas 9.2 x 5.0 in, dpi 300, colour semantics, legend, axes, fonts), so the output is still

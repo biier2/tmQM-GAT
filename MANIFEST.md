@@ -1,15 +1,15 @@
 # MANIFEST
 
 Every file tracked in this repository, with its size in bytes and its md5.
-Generated 2026-11-22; 444 files (this file excluded).
+Generated 2026-11-29; 444 files (this file excluded).
 
 | # | Path | Bytes | md5 |
 |---:|---|---:|---|
 | 1 | `.gitattributes` | 335 | `e127fd2a787a4d37b8778f4caea14c21` |
 | 2 | `.gitignore` | 247 | `d19964567f70fb53d8680888830fd41d` |
 | 3 | `LICENSE` | 1326 | `33e42e2a1534680a9427330fdb221e8f` |
-| 4 | `README.md` | 13229 | `19acf382f85d8435a3219ea1e2a6aedb` |
-| 5 | `REVIEW_PACKAGE.md` | 7791 | `96991cf589196c1301be4f30d1ef85ef` |
+| 4 | `README.md` | 13302 | `f5e345dc814414106924103cf1a5df51` |
+| 5 | `REVIEW_PACKAGE.md` | 8102 | `84a80352b19dee9541ad523c47dd7ceb` |
 | 6 | `analysis/CN_Control.ipynb` | 456874 | `8304ce7450bd3ac525691b7608b8514f` |
 | 7 | `analysis/_audit_boot.py` | 3339 | `720aacf5448c66d6a25c0b71ba6891e3` |
 | 8 | `analysis/_audit_conformal.py` | 3396 | `1079eaa4332bd8daade8e231b0f599a2` |
@@ -165,7 +165,7 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 158 | `baselines/server_package/README_GH.md` | 3774 | `51f57ab5cb0b01a5efe3b1ba37697494` |
 | 159 | `baselines/server_package/README_dimenet_fixed.md` | 6522 | `90b4e8b09e95a9e3108b580916fc9aec` |
 | 160 | `baselines/server_package/README_schnet_fixed.md` | 4231 | `5b273d273eb801d6b11d72e22a4e2de3` |
-| 161 | `baselines/server_package/README_server.md` | 3911 | `a6e6b0a1250c54128fe960c0dd56f26c` |
+| 161 | `baselines/server_package/README_server.md` | 3978 | `58b26545c0d8a1078f81493504bf6ada` |
 | 162 | `baselines/server_package/reset_dimenet_checkpoint.py` | 3326 | `9bb03d486ead1b434d7d74e549fbdcd5` |
 | 163 | `baselines/server_package/server_baselines.py` | 10124 | `2a8bcad124b6fe063f7275f7b2efb2bb` |
 | 164 | `baselines/server_package/server_case_study.py` | 13571 | `7a7fbc210f61c6dd017d00a27fae7bfe` |
@@ -176,7 +176,7 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 169 | `baselines/server_package/server_train_EF.py` | 18748 | `1fff2bf88396a2d31e644b736e6a40cc` |
 | 170 | `baselines/server_package/server_train_GH.py` | 19742 | `f33b8c0537fb7ef7ea0a6bd876afd1b4` |
 | 171 | `baselines/server_package/server_train_variants.py` | 18680 | `92161b814719bdafa4c07f3237a5bf2f` |
-| 172 | `data_indices/README.md` | 5289 | `b5a44cb27da3c6f7654b3573fd15f10a` |
+| 172 | `data_indices/README.md` | 5605 | `955edba02c4b3784c9f815309fe49d43` |
 | 173 | `data_indices/README_paper_domain_vA.md` | 2788 | `7d6cb36ca81f6ece475706100cf5452e` |
 | 174 | `data_indices/ablation_diffs.csv` | 1433 | `7eee3e6d30a1d083ef19fde44a0ed9d1` |
 | 175 | `data_indices/atom_maps.npz` | 4561959 | `ef8498413869db3ae203e60f60274ff4` |
@@ -201,8 +201,8 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 194 | `data_indices/tmqmg_reconciliation.json` | 2274 | `385871a6204533125e66778a1f0b095b` |
 | 195 | `data_indices/vA_rebuild.npz` | 722806 | `ffe91f1e3eba0e3dd689880c4e5747ea` |
 | 196 | `data_indices/vA_removed_kept.npy` | 200 | `f1939a817db3b007761911711be715e4` |
-| 197 | `data_indices/xai_ablation_reconciliation.json` | 637 | `908bad1c8b62a11f229a972f49c2fa7b` |
-| 198 | `data_indices/xai_indices.npy` | 16128 | `73a63a59673973a63aac1ae52230e3d2` |
+| 197 | `data_indices/xai_ablation_reconciliation.json` | 775 | `888d812c1360c58a8d775f11544a04cc` |
+| 198 | `data_indices/xai_indices.npy` | 16128 | `de456b9290c5c2339a63b5610601ca64` |
 | 199 | `deployment/ligand_library.ipynb` | 12338 | `ebec435a972751d2dd9d9c6cb7caf0d4` |
 | 200 | `deployment/scorer.ipynb` | 14280 | `dd6db67e3b5222d2393b6cb7b15f0024` |
 | 201 | `deployment/scorer_3d_only.ipynb` | 16250 | `2b51e30f5c513ce2e37de37d35d2d3f0` |
@@ -218,14 +218,14 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 211 | `figures/figure_code_20261006/Figure2_eight_property_comparison/render_fig2c_v2.py` | 2313 | `ff94a994276f1fa79f8d1de0d2c7ac9f` |
 | 212 | `figures/figure_code_20261006/Figure2_eight_property_comparison/results/MANIFEST.md5` | 58 | `25188a84184010b98491f2303baba48c` |
 | 213 | `figures/figure_code_20261006/Figure2_eight_property_comparison/results/fig2_eight_property.png` | 556975 | `c13e9e1c8fd1e693b83f5ee729eda783` |
-| 214 | `figures/figure_code_20261006/Figure3_baseline_comparison/README.md` | 5062 | `f586b116e1e7f2d82bb681c4fe415cc9` |
+| 214 | `figures/figure_code_20261006/Figure3_baseline_comparison/README.md` | 5113 | `2b75a9966e0aa53ca5c74f5dcf8283af` |
 | 215 | `figures/figure_code_20261006/Figure3_baseline_comparison/baseline_results_new.json` | 1528 | `85cc292d1c3e505e3c8f6c0974d59714` |
 | 216 | `figures/figure_code_20261006/Figure3_baseline_comparison/fig3_plot.py` | 9291 | `75a82351b3246d76449f2227ec8d1b62` |
-| 217 | `figures/figure_code_20261006/Figure3_baseline_comparison/fig3a_7models.py` | 4377 | `e2011f73c92b919331892ce15c46ee6d` |
+| 217 | `figures/figure_code_20261006/Figure3_baseline_comparison/fig3a_7models.py` | 4397 | `0c0ded912bc21d8b941091c8227d09c7` |
 | 218 | `figures/figure_code_20261006/Figure3_baseline_comparison/fig3a_intensive5_original10models_reference.py` | 4727 | `fc9c6327d0898fdf31b20694e4db5acc` |
 | 219 | `figures/figure_code_20261006/Figure3_baseline_comparison/fig_profile.py` | 3183 | `8b69614cebc0616b864c78cf5ae849dd` |
-| 220 | `figures/figure_code_20261006/Figure3_baseline_comparison/make_tableS7_values.py` | 1302 | `4a6d1234211deaef2328662ca5f92e9b` |
-| 221 | `figures/figure_code_20261006/Figure3_baseline_comparison/original_directory_notes.md` | 1108 | `a87753c748b4c68e43bced64852effed` |
+| 220 | `figures/figure_code_20261006/Figure3_baseline_comparison/make_tableS7_values.py` | 1343 | `837102439d57864280f539288220e1eb` |
+| 221 | `figures/figure_code_20261006/Figure3_baseline_comparison/original_directory_notes.md` | 1142 | `93ddb8749752c0d769dc43fcc3674866` |
 | 222 | `figures/figure_code_20261006/Figure3_baseline_comparison/r1_final_tables.json` | 4866 | `f64b015a0523c33cae65a7e171cf310c` |
 | 223 | `figures/figure_code_20261006/Figure3_baseline_comparison/results/MANIFEST.md5` | 60 | `03437d14de9843a77b7521b5ceab6537` |
 | 224 | `figures/figure_code_20261006/Figure3_baseline_comparison/results/fig3_baseline_profile.png` | 261969 | `ad19b3bf7631a80db9932c6dda1db0f9` |
@@ -235,7 +235,7 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 228 | `figures/figure_code_20261006/Figure5_occlusion_attribution/data_and_rerun_scripts/perturbation_A_results.json` | 1387 | `ee212cd1b5246f332169bfc7db36f3f6` |
 | 229 | `figures/figure_code_20261006/Figure5_occlusion_attribution/data_and_rerun_scripts/reval_perturbation_A.py` | 7939 | `eb9a8a8eeb3d099ef9d9ec7eac0747a4` |
 | 230 | `figures/figure_code_20261006/Figure5_occlusion_attribution/render_fig5_new.py` | 1831 | `e7aaa4a7bcc3f485d85d5eb80678931c` |
-| 231 | `figures/figure_code_20261006/Figure6_tmQMg_cross_protocol/README.md` | 3730 | `b3eb0b4e6a5f3eb6d9f18992e02959bd` |
+| 231 | `figures/figure_code_20261006/Figure6_tmQMg_cross_protocol/README.md` | 3747 | `268f4d89cf9966e86b9ec27f65f020d1` |
 | 232 | `figures/figure_code_20261006/Figure6_tmQMg_cross_protocol/current_manuscript_data/crossfunct_A_results.json` | 860 | `711a3ed4ae43e372896b161bb46ea802` |
 | 233 | `figures/figure_code_20261006/Figure6_tmQMg_cross_protocol/current_manuscript_data/server_crossfunct_A.py` | 10522 | `9a560b9940ab28ec2c5b797dc7d2a264` |
 | 234 | `figures/figure_code_20261006/Figure6_tmQMg_cross_protocol/fig6_plot.py` | 4870 | `cf239a444ac500abec4bcc9a20900fd4` |
@@ -337,19 +337,19 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 330 | `repro/fig7_r26_20261115/results/fig7_new.png` | 141327 | `bee38a8830ce577d2fbde75fd277e6ad` |
 | 331 | `repro/fig7_r26_20261115/results/fig7_old_check.png` | 141328 | `156e760d9290d9ce7032e9c60148d3b4` |
 | 332 | `repro/review_package_20261021/LARGE_FILES.md` | 4910 | `dd2ed6ae2bc965e6678f6948d8a71563` |
-| 333 | `repro/review_package_20261021/MANIFEST.md5` | 2857 | `57f6d46b3e874855c32b4ecf19f2c18f` |
-| 334 | `repro/review_package_20261021/README.md` | 11006 | `cfac7f55d3f346ad45525c82811bb237` |
+| 333 | `repro/review_package_20261021/MANIFEST.md5` | 2857 | `6e7fdc8d259a1d811da0578c68d8be96` |
+| 334 | `repro/review_package_20261021/README.md` | 11261 | `e83351de17cca1f2735f9e5179520d43` |
 | 335 | `repro/review_package_20261021/export_atom_maps.py` | 11835 | `a1f83aabaa55bfc23110ad15c1201859` |
 | 336 | `repro/review_package_20261021/export_catalysts.py` | 4528 | `542bf0924de75fbee13177ffe1c2b25b` |
 | 337 | `repro/review_package_20261021/export_indices.py` | 9678 | `49e0f7d6809bf6663ddb10a3487f525b` |
 | 338 | `repro/review_package_20261021/export_metal_weight.py` | 6093 | `d33d2d864ff84ca624b32b5de9e93516` |
 | 339 | `repro/review_package_20261021/export_preds.py` | 3733 | `d55f7257de4a07da762499f1da4c9345` |
 | 340 | `repro/review_package_20261021/export_tmqmg.py` | 5257 | `2f727f72cf996bcf8bdc52e432408e14` |
-| 341 | `repro/review_package_20261021/export_xai_ablation.py` | 3586 | `c59dfbca2f103e8a42ac27a9b29a446c` |
+| 341 | `repro/review_package_20261021/export_xai_ablation.py` | 4025 | `3ffa690b77b1986297546b97ff1f9e98` |
 | 342 | `repro/review_package_20261021/recompute_tables.py` | 7996 | `2cc4d20e42d5b09bfb14a8133ce52c47` |
 | 343 | `repro/review_package_20261021/verify_atom_maps.py` | 4204 | `14f3daa8b0323801889d6cc978f1fb88` |
 | 344 | `repro/review_package_20261021/verify_catalysts_etkdg.py` | 4671 | `6a61604dec8b3127f47b3a647ff0b7a1` |
-| 345 | `repro/round11_20261122/README.md` | 6156 | `5d2528b43a5c6b4446b7378d6b4b6d69` |
+| 345 | `repro/round11_20261122/README.md` | 6343 | `a7e61d98a0ca49cf944e6fb23a17f0e7` |
 | 346 | `repro/round11_20261122/charge_input/build_charge_vector.py` | 2552 | `f91f4339ffed5d27390119cdfdd2b2f2` |
 | 347 | `repro/round11_20261122/charge_input/checkpoints/dimenetq_fold0_seed123.pt` | 7637874 | `dd429225e1bc2674a4c4c71ec3f07051` |
 | 348 | `repro/round11_20261122/charge_input/checkpoints/dimenetq_fold0_seeds42_456.pt` | 15273063 | `70a04331821999f8ad7ffb805dd54d2c` |
@@ -357,20 +357,20 @@ Generated 2026-11-22; 444 files (this file excluded).
 | 350 | `repro/round11_20261122/charge_input/fixed_q.npz` | 90641 | `1db02ba9c82da4d20e1e15af0cd8c893` |
 | 351 | `repro/round11_20261122/charge_input/merge_eval_q.py` | 8211 | `b08300ff8de5de43eba0377fc902bd83` |
 | 352 | `repro/round11_20261122/charge_input/q_vs_base_results.json` | 1549 | `cda1cc5c6de53432ae0a7917c77de196` |
-| 353 | `repro/round11_20261122/table_stats/compute_s31_s33.py` | 2776 | `1a4ddc3588114a2ee70897a5b17e6577` |
-| 354 | `repro/round11_20261122/table_stats/compute_s32.py` | 3732 | `db7390f35c09f63e5f551c26e6184bba` |
-| 355 | `repro/round11_20261122/xtb_timing/bench_xtb.py` | 3820 | `e36407f70c7462e4f94f563557437fcb` |
+| 353 | `repro/round11_20261122/table_stats/compute_s31_s33.py` | 2838 | `1ea71aea594cda49836b4bf5a30c6fec` |
+| 354 | `repro/round11_20261122/table_stats/compute_s32.py` | 3765 | `19fef050ebb5bf127a3d219b56b3c51d` |
+| 355 | `repro/round11_20261122/xtb_timing/bench_xtb.py` | 3836 | `1da2f1b7680686777148822caa82476c` |
 | 356 | `repro/round11_20261122/xtb_timing/xtb_timing.json` | 827 | `94b4c7ad367d4122de1268d1a052d3a0` |
-| 357 | `repro/round11_20261125_s27/README.md` | 3479 | `a97219dbc2b9f22ed1ea26d67625f057` |
-| 358 | `repro/round11_20261125_s27/analyze_s27.py` | 2143 | `f5bdc301a65c4be282552eb2159d5fd2` |
-| 359 | `repro/round11_20261125_s27/rerun_s27.py` | 21967 | `16e5fe47750fbdce7c06396878f079f4` |
+| 357 | `repro/round11_20261125_s27/README.md` | 3522 | `3774fce8c1977957a43d1d5e70174343` |
+| 358 | `repro/round11_20261125_s27/analyze_s27.py` | 2159 | `1c268ed0684e7fc7c07c399216d5ca1a` |
+| 359 | `repro/round11_20261125_s27/rerun_s27.py` | 21966 | `fb7de918e0bed699855484a6615a55f6` |
 | 360 | `repro/round11_20261125_s27/s27_rerun_results.json` | 6846 | `b98c868cc2b0a506306df208dd09ee07` |
 | 361 | `repro/round8_recon_20261015/case_mae_recalc.py` | 4150 | `8cc5bc55a985ff286b165f9b2a7fb3c0` |
 | 362 | `repro/round8_recon_20261015/check_s2_members.py` | 1716 | `2e0c56f5700030d7d343a05f3a93175b` |
 | 363 | `repro/round8_recon_20261015/check_s2_subsets.py` | 3192 | `5a40297758c9a1627943986e90fd8378` |
 | 364 | `repro/round8_recon_20261015/check_te_idx.py` | 2652 | `ccab4a21b4be37b36f3f2e5744d448dd` |
 | 365 | `repro/round8_recon_20261015/conformal_quantile_compare.json` | 5479 | `d61d7dee0b792a24b94c72d3e0cdd7d0` |
-| 366 | `repro/round8_recon_20261015/extract_log_gaps.py` | 2939 | `2ac02249a96c2442f2e9cb9fb40eed99` |
+| 366 | `repro/round8_recon_20261015/extract_log_gaps.py` | 2955 | `a22889e1e4cb398a84d883283cdf8a8d` |
 | 367 | `repro/round8_recon_20261015/fields_embed_ef.py` | 5966 | `f54f2cfe83bc2e86c1cc5fb721b284d7` |
 | 368 | `repro/round8_recon_20261015/gating_recon.json` | 2549 | `de05fa74bcda04eec32971ba3f53131e` |
 | 369 | `repro/round8_recon_20261015/recon_conformal_gating.py` | 6945 | `f527d7c3362e7e0c7d79b3efa14a5bc6` |

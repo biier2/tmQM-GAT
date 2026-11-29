@@ -2,10 +2,11 @@
 """Export the XAI sample indices and the 24 paired ablation R2 differences.
 
 xai_indices.npy
-    Exactly the protocol of the manuscript (SI S5.2, P122) and of
-    analysis/reval_perturbation_A.py: RandomState(123).choice(90_377, 2_000,
-    replace=False).  Values are indices into the 90,377-complex retained
-    domain, i.e. row numbers of data_indices/retained_ids.csv.
+    Exactly the protocol of the manuscript (SI Section S5.2): the 2,000
+    complexes are drawn from the fixed 13,556-complex held-out test set with
+    RandomState(20261114).choice(len(te_idx), 2_000, replace=False), where
+    te_idx is loaded from data_indices/ensemble_split_new.npz.  Values are
+    domain indices, i.e. row numbers of data_indices/retained_ids.csv.
 
 ablation_diffs.csv
     Corrected metal-weighting ablation (27,993-complex cohort, weights
@@ -25,10 +26,13 @@ try:
 except Exception:
     pass
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data_indices')
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
+OUT = os.path.join(HERE, 'data_indices')
 SRC_JSON = r'D:\ml\paper\draft\round7\ablation_weight_recompute_r17q3.json'
-N_DOMAIN = 90377
+SPLIT_NPZ = os.path.join(ROOT, 'data_indices', 'ensemble_split_new.npz')
 N_XAI = 2000
+XAI_SEED = 20261114
 SEEDS = [42, 123, 456]
 TARGETS = ['gap', 'homo', 'lumo', 'dipole', 'metal_charge', 'E_elec', 'E_disp', 'polarizability']
 
@@ -36,8 +40,10 @@ TARGETS = ['gap', 'homo', 'lumo', 'dipole', 'metal_charge', 'E_elec', 'E_disp', 
 def main():
     os.makedirs(OUT, exist_ok=True)
 
-    idx = np.random.RandomState(123).choice(N_DOMAIN, N_XAI, replace=False).astype(np.int64)
-    assert len(np.unique(idx)) == N_XAI and idx.min() >= 0 and idx.max() < N_DOMAIN
+    te_idx = np.load(SPLIT_NPZ)['te_idx'].astype(np.int64)
+    pick = np.sort(np.random.RandomState(XAI_SEED).choice(len(te_idx), N_XAI, replace=False))
+    idx = te_idx[pick].astype(np.int64)
+    assert len(np.unique(idx)) == N_XAI and idx.min() >= 0
     np.save(os.path.join(OUT, 'xai_indices.npy'), idx)
     print(f'xai_indices.npy: {len(idx):,} indices, first 5 {idx[:5].tolist()}, '
           f'max {int(idx.max())}', flush=True)
@@ -68,8 +74,8 @@ def main():
     recon_path = os.path.join(OUT, 'xai_ablation_reconciliation.json')
     with open(recon_path, 'w', encoding='utf-8') as f:
         json.dump({
-            'xai': {'generator': 'np.random.RandomState(123).choice(90377, 2000, replace=False)',
-                    'n': N_XAI, 'domain_n': N_DOMAIN},
+            'xai': {'generator': 'np.random.RandomState(20261114).choice(len(te_idx), 2000, replace=False); te_idx from data_indices/ensemble_split_new.npz (13,556-complex test set)',
+                    'n': N_XAI, 'test_n': 13556, 'source': 'data_indices/ensemble_split_new.npz'},
             'ablation': {'source': SRC_JSON, 'cohort_n': 27993, 'seeds': SEEDS,
                          'targets': TARGETS, 'mean_diff': mean_diff,
                          'sd_ddof0': sd_diff, 'weight_norm_range': [0.734320878982544, 1.1959400177001953]},

@@ -36,8 +36,8 @@ free-standing "(a)" / "(b)" paragraphs in the main text.
 | `fig3a_7models.py` | older panel-(a)-only script (9.2 × 5.0 in = 2,760 × 1,500 px) |
 | `fig_profile.py` | older panel-(b)-only script (`bbox_inches='tight'`) |
 | `fig3a_intensive5_original10models_reference.py` | the pre-R15 ten-model version (with 2D GCN / GIN / 3D GCN), kept for comparison only |
-| `baseline_results_new.json` | results of the three models moved to SI Table S7 |
-| `make_tableS7_values.py` | recomputes every cell of Table S7 from that JSON |
+| `baseline_results_new.json` | results of the three models moved to SI Table S14 (originally S7) |
+| `make_tableS7_values.py` | recomputes every cell of Table S14, originally S7, from that JSON |
 | `original_directory_notes.md` | condensed note on the R15 revision and the data check |
 
 ## Reproducing
@@ -83,7 +83,7 @@ Two details are easy to lose when re-deriving the figure:
 - Panel (a): the mean8 / mean5 values in `r1_final_tables.json`, matching Table 3
   cell by cell.
 - Panel (b): the five series values matching Table 2 and Table 3.
-- The three models removed from (a) and moved to Table S7: 2D GCN mean R² 0.542,
+- The three models removed from (a) and moved to Table S14 (originally S7): 2D GCN mean R² 0.542,
   GIN 0.849, 3D GCN 0.353 (new domain 90,377; single model, seed 42; test set
   13,556).
 

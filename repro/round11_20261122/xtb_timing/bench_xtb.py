@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Time one GFN2-xTB single point and the WBO file parse on representative
-held-out complexes (the timing quoted in SI Section S3.3 and Table S24).
+held-out complexes (the timing quoted in SI Section S3.3 and Table S10, originally S24).
 
 The XYZ inputs are taken from the released tmQM geometries (X1/X2/X3 archives),
 sampled at the 10th/25th/50th/75th/90th percentiles of the test-set atom count.

@@ -42,7 +42,7 @@ nohup python server_infer_geoms.py > infer_geoms.log 2>&1 &   # run after traini
 ## Supplementary inference jobs (after training, re-run the paper's old content with the new checkpoints)
 ```bash
 python server_crossfunct_A.py   # §3.6 cross-functional: A ensemble → 73,438 tmQMg entries (about 30-40 min)
-python server_case_study.py     # §3.7 Case Study: A+D ensemble × 18 catalysts (about 5-10 min)
+python server_case_study.py     # §3.7 legacy 18-catalyst list (includes Fe-cat2, removed from the final 17-catalyst case study; see SI Table S29) (about 5-10 min)
 ```
 - prerequisite: `tmQMg_properties_and_targets.csv` in the same directory (already on the server)
 - outputs: `crossfunct_A_results.json` + `crossfunct_A_preds.npz` (Fig6 re-render),
